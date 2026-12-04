@@ -9,9 +9,6 @@ https://operativmm.az/tvs/arb24/stream/index.m3u8
 #EXTINF:-1 group-title="Азербайджан" tvg-id="SpaceTV.az",Space TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://operativmm.az/tvs/space/stream8/index.m3u8
-#EXTINF:-1 group-title="Азербайджан" tvg-id="BakuTV.az",Baku TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://rtmp.baku.tv/hls/bakutv.m3u8
 #EXTINF:-1 group-title="Турция" tvg-id="TRT1.tr@HD",TRT 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://tv-trt1.medya.trt.com.tr/master.m3u8
@@ -32,6 +29,7 @@ https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=a20ac41e-bdc3-4aa1-934d-2
 https://dogus.daioncdn.net/ntv/ntv.m3u8?app=ntv_web
 #EXTINF:-1 group-title="Турция" tvg-id="CNNTurk.tr@SD",CNN Türk (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://85.117.61.84/
 http://85.117.61.84/cnnturk/index.m3u8
 #EXTINF:-1 group-title="Турция" tvg-id="AHaber.tr@SD",A Haber (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -53,13 +51,13 @@ http://31.148.5.241/kanal_15/index.m3u8
 http://31.148.5.241/kanal_11/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="Domashniy.ru@SD",Домашний
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://31.148.5.241/
 http://31.148.5.241/kanal_14/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="TVCentr.ru@SD",ТВ Центр
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221.smil/playlist.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="Zvezda.ru@SD",Звезда
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://31.148.5.241/
 http://31.148.5.241/kanal_17/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="Mir24.ru@SD",Мир 24 (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -75,5 +73,4 @@ https://vod.tuva.ru/friday/index.m3u8
 http://185.23.80.23:8080/2x2/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="MuzTV.ru@SD",МУЗ-ТВ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://31.148.5.241/
 http://31.148.5.241/kanal_20/index.m3u8
