@@ -39,6 +39,9 @@ http://85.117.61.84/cnnturk/index.m3u8
 #EXTINF:-1 group-title="Турция" tvg-id="AHaber.tr@SD",A Haber (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8
+#EXTINF:-1 group-title="Турция" tvg-id="DMAX.tr@SD",DMAX (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/dmaxhd.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="NTV.ru@SD",НТВ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 http://31.148.5.241/kanal_4/index.m3u8
@@ -50,14 +53,17 @@ http://31.148.5.241/kanal_19/index.m3u8
 http://31.148.5.241/kanal_13/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="TV3.ru@SD",ТВ-3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://31.148.5.241/
 http://31.148.5.241/kanal_15/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="RENTV.ru@SD",РЕН ТВ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 http://31.148.5.241/kanal_11/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="Domashniy.ru@SD",Домашний
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://31.148.5.241/
 http://31.148.5.241/kanal_14/index.m3u8
+#EXTINF:-1 group-title="Россия" tvg-id="TVCentr.ru@SD",ТВ Центр
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221.smil/playlist.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="Zvezda.ru@SD",Звезда
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 http://31.148.5.241/kanal_17/index.m3u8
@@ -72,7 +78,6 @@ http://31.148.5.241/kanal_18/index.m3u8
 https://vod.tuva.ru/friday/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="2x2.ru@SD",2x2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://185.23.80.23:8080/
 http://185.23.80.23:8080/2x2/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="MuzTV.ru@SD",МУЗ-ТВ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
