@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 group-title="Азербайджан" tvg-id="XezerTV.az@SD",Xəzər TV (1080p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xezertv.az/
-https://xezer.tvstream.az/hls/stream/index.m3u8
 #EXTINF:-1 group-title="Азербайджан" tvg-id="ARB24.az@SD",ARB 24
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://operativmm.az/tvs/arb24/stream/index.m3u8
@@ -12,12 +8,12 @@ https://operativmm.az/tvs/space/stream8/index.m3u8
 #EXTINF:-1 group-title="Азербайджан" tvg-id="BakuTV.az",Baku TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://rtmp.baku.tv/hls/bakutv.m3u8
-#EXTINF:-1 group-title="Турция" tvg-id="TRT1.tr@HD",TRT 1
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://tv-trt1.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 group-title="Турция" tvg-id="TRTHaber.tr@SD",TRT Haber (720p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://tv-trthaber.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 group-title="Турция" tvg-id="ATV.tr@SD",ATV (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8
 #EXTINF:-1 group-title="Турция" tvg-id="KanalD.tr@SD",Kanal D (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
@@ -35,7 +31,6 @@ https://dogus.daioncdn.net/ntv/ntv.m3u8?app=ntv_web
 http://85.117.61.84/cnnturk/index.m3u8
 #EXTINF:-1 group-title="Турция" tvg-id="AHaber.tr@SD",A Haber (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://rnttwmjcin.turknet.ercdn.net/
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8
 #EXTINF:-1 group-title="Турция" tvg-id="DMAX.tr@SD",DMAX (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
