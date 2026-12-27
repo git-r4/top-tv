@@ -6,6 +6,9 @@ https://xezer.tvstream.az/hls/stream/index.m3u8
 #EXTINF:-1 group-title="Азербайджан" tvg-id="ARB24.az@SD",ARB 24
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://operativmm.az/tvs/arb24/stream/index.m3u8
+#EXTINF:-1 group-title="Азербайджан" tvg-id="SpaceTV.az@SD",Space TV (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://operativmm.az/tvs/space/stream8/index.m3u8
 #EXTINF:-1 group-title="Азербайджан" tvg-id="BakuTV.az@SD",Baku TV (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://rtmp.baku.tv/hls/bakutv.m3u8
